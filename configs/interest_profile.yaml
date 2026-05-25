@@ -1,0 +1,21 @@
+# 兴趣画像配置 —— 定义你的关注领域
+
+high_priority:
+  - "Agent 架构设计与编排"
+  - "RAG 系统优化（检索、排序、生成）"
+  - "LLM 推理与对齐"
+  - "多智能体协作"
+  - "Prompt Engineering 高级技巧"
+
+low_priority:
+  - "通用 NLP 任务（NER, 情感分析）"
+  - "模型压缩与量化"
+
+ignore:
+  - "纯数学理论推导"
+  - "计算机视觉（非多模态方向）"
+  - "语音识别与合成"
+
+filter:
+  relevance_threshold: 7
+  top_k: 5

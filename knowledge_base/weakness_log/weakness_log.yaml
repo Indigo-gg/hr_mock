@@ -1,0 +1,15 @@
+entries:
+- id: wl-20260525-001
+  last_review: null
+  overall_score: 3
+  recommended_review_date: '2026-05-28T15:37:14.262697Z'
+  review_count: 0
+  timestamp: '2026-05-25T15:37:14.263696Z'
+  topic_id: rag_overview
+  topic_title: RAG（检索增强生成）
+  weaknesses:
+  - gap: 检索-生成架构的明确描述
+    severity: medium
+  - gap: 与纯语言模型的工作过程对比
+    severity: medium
+version: '1.0'

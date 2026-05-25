@@ -1,0 +1,72 @@
+# Lumina-Scholar 全局配置
+
+app:
+  name: "Lumina-Scholar"
+  version: "0.1.0"
+  data_dir: "./data"
+  knowledge_base_dir: "./knowledge_base"
+  log_level: "INFO"
+
+llm:
+  default_provider: "xiaomi"
+  model_routing:
+    news_summary: "mimo-v2.5"
+    debate_argument: "mimo-v2.5"
+    debate_synthesis: "mimo-v2.5-pro"
+    socrates_question: "mimo-v2.5"
+    observer_eval: "mimo-v2.5"
+    cartographer_merge: "mimo-v2.5"
+    report_generation: "mimo-v2.5-pro"
+  temperature:
+    creative: 0.8
+    analytical: 0.2
+  api_keys:
+    google: "${GOOGLE_API_KEY}"
+    openai: "${OPENAI_API_KEY}"
+    xiaomi: "${XIAOMI_API_KEY}"
+
+embedding:
+  model: "text-embedding-3-small"
+  dimensions: 512
+  provider: "openai"
+
+vector_db:
+  provider: "chromadb"
+  persist_dir: "./data/chromadb"
+  distance_metric: "cosine"
+
+news:
+  schedule: "0 8 * * *"
+  sources:
+    - type: "rss"
+      name: "ArXiv CS.AI"
+      url: "https://rss.arxiv.org/rss/cs.AI"
+      enabled: true
+    - type: "api"
+      name: "HackerNews Top"
+      endpoint: "https://hacker-news.firebaseio.com/v0/topstories.json"
+      enabled: true
+  filter:
+    top_k: 8
+    similarity_threshold: 0.3
+  debate:
+    rounds: 2
+    max_tokens_per_turn: 800
+
+socrates:
+  default_max_layers: 3
+  max_questions_per_layer: 5
+  max_hints_per_layer: 2
+  scoring_rubric:
+    follow_up_threshold: 4
+    hint_threshold: 7
+    pass_threshold: 7
+  spaced_repetition:
+    algorithm: "sm2"
+    initial_interval_days: 3
+    easy_bonus: 1.3
+
+cartographer:
+  dedup_threshold: 0.92
+  merge_strategy: "append_only"
+  auto_tag_count: 5

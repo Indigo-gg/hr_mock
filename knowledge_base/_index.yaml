@@ -1,0 +1,18 @@
+# Lumina-Scholar Knowledge Base Index
+# This file is automatically updated when knowledge is added or modified
+
+version: "1.0"
+last_updated: "2026-05-25T00:00:00Z"
+
+# Topic index
+topics: []
+
+# Tag index
+tags: []
+
+# Statistics
+stats:
+  total_topics: 0
+  total_tags: 0
+  last_daily_brief: null
+  last_weakness_log: null

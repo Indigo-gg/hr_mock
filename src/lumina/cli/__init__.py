@@ -1,0 +1,1 @@
+"""Lumina-Scholar CLI package."""

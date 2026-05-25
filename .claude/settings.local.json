@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda activate *)",
+      "Bash(D:\\\\envs\\\\anaconda\\\\condabin\\\\conda.bat activate *)",
+      "Bash(/d/envs/anaconda/condabin/conda.bat activate *)",
+      "Bash(where conda *)",
+      "Read(//c/Users/31239/anaconda3/**)",
+      "Read(//c/ProgramData/anaconda3/**)",
+      "Read(//c/Users/31239/**)",
+      "Bash(/d/envs/anaconda/Scripts/conda.exe run *)",
+      "Read(//d/envs/anaconda/envs/llm3.12/**)",
+      "Read(//d/envs/anaconda/envs/llm3.12/bin/**)",
+      "Bash(/d/envs/anaconda/envs/llm3.12/python.exe *)",
+      "Bash(python -c \"from lumina.config import get_settings; s = get_settings\\(\\); print\\(f'App: {s.app.name} v{s.app.version}'\\); print\\(f'LLM provider: {s.llm.default_provider}'\\); print\\(f'KB dir: {s.app.knowledge_base_dir}'\\); print\\(f'Socrates max layers: {s.socrates.default_max_layers}'\\); print\\('Settings loaded OK'\\)\")"
+    ]
+  }
+}
